@@ -6,7 +6,7 @@
 
 ## 2. Stop and correct it whenever you want.
 
-In each iteration, it takes the current difference with master or main. Therefore, you can stop it at any time if you need to improve the prompt.
+In each iteration, it takes the current difference from the branch from which it starts. Therefore, you can stop it at any time if you need to improve the prompt.
 
 ## 3. If the project is big let the details for you.
 
